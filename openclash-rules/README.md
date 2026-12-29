@@ -147,5 +147,5 @@ rules:
 - `ip-prefix-list/MICROSOFT-only_ip_blocks.yaml` - IP-PREFIX-LIST MICROSOFT only_ip_blocks IP ranges
 - `ip-prefix-list/AWS_EC2-only_ip_blocks.yaml` - IP-PREFIX-LIST AWS_EC2 only_ip_blocks IP ranges
 
-*Last updated: 2026-12-29T05:40:44.072976Z*
+*Last updated: 2026-12-29T19:32:07.182103Z*
 *Total files converted: 97*
